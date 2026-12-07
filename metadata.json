@@ -1,0 +1,6 @@
+{
+  "name": "Northgate Hack 2026",
+  "description": "36-hour collegiate engineering and software hackathon at Northgate University, featuring hardware and AI tracks, weekend schedule, and team registration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
